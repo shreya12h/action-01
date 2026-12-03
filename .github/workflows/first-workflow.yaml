@@ -8,3 +8,10 @@ jobs:
     steps:
     - name: Welcome message
       run: echo "Welcome to first workflow"
+
+    - name: Display Files
+      run: ls -lrtha
+
+      
+    - name: Cat the Readme.md
+      run: cat README.md
