@@ -1,0 +1,19 @@
+name: Multiple Workflow Job
+
+on: push
+
+jobs:
+  build_job_1:
+    runs-on: ubuntu-latest
+    steps:
+    - name: first command
+      run: sudo apt install jq
+
+    - name: check version details
+      run: jq --version >> version.txt
+  
+  display_version:
+    runs-on: ubuntu-latest
+    steps:
+    - name: RUN Cat
+      run: cat version.txt
